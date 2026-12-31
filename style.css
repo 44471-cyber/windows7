@@ -95,6 +95,7 @@ main > #topBar {
     width: 100%;
     top: 0;
     left: 0;
+    z-index: 1;
 }
 
 #topBar p {
@@ -137,10 +138,15 @@ button {
 }
 
 .paint {
-    background-color: white;
+    background-color: rgb(184, 184, 184);
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 100vh;
+    min-height: 89vh;
+    position: fixed;
+    top: 26px;
+    left: 0;
     width: 100%;
 }
+
+canvas { background-color: white; }

@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center" style="background: linear-gradient(to right, rgba(0, 6, 183, 0.6), rgba(0, 92, 220, 0.6));">
 
 # Windows 7 Recreation
 
@@ -10,4 +10,4 @@ Visit it here: https://44471-cyber.github.io/windows7/index.html
 
 > [!NOTE] It is not finished yet, so I'd like some contribution from you!
 
-> -- 44471-cyber
+> Sincerely, 44471-cyber

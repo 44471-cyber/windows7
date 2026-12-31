@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="../style.css">
+        <link rel="stylesheet" href="../../style.css">
         <link rel="icon" href="../favicon.png" type="image/png">
         <title>Windows 7 Recreation | Paint</title>
     </head>
@@ -20,7 +20,9 @@
                 </div>
             </div>
 
-            <div class="paint"></div>
+            <div class="paint">
+                <canvas id="board" width="640" height="640"></canvas>
+            </div>
         </main>
 
         <div class="computerInfo" style="display: none;">
@@ -58,14 +60,14 @@
         </div>
 
         <div class="taskbar">
-            <img src="../icon.png"
+            <img src="../../icon.png"
                 height="55"
                 width="55"
                 alt="Windows icon"
                 draggable="false"
                 onclick="clickIcon()"
             />
-            <img src="../App_icons/paint.png" width="55" height="55" draggable="false"/>
+            <img src="../../App_icons/paint.png" width="55" height="55" draggable="false"/>
 
             <div class="time">
                 <p id="currentTime">??:??:??</p>
@@ -73,7 +75,8 @@
             </div>
         </div>
 
-        <script src="../time.js"></script>
-        <script src="../icon.js"></script>
+        <script src="../../time.js"></script>
+        <script src="../../icon.js"></script>
+        <script src="paint.js"></script>
     </body>
 </html>
