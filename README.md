@@ -8,6 +8,7 @@ Visit it here: https://44471-cyber.github.io/windows7/index.html
 
 </div>
 
-> [!NOTE] It is not finished yet, so I'd like some contribution from you!
+> [!NOTE]
+> It is not finished yet, so I'd like some contribution from you!
 
 > Sincerely, 44471-cyber

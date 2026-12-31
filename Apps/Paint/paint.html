@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="../../style.css">
-        <link rel="icon" href="../favicon.png" type="image/png">
+        <link rel="icon" href="../../favicon.png" type="image/png">
         <title>Windows 7 Recreation | Paint</title>
     </head>
     <body>
@@ -12,7 +12,7 @@
             <div id="topBar">
                 <p>Untitled - Paint</p>
                 <div id="buttons">
-                    <button>_</button>
+                    <button onclick="minimizeApp('paint', 'class')">_</button>
                     <button>O</button>
                     <button id="close">
                         <a href="../../index.html">X</a>
@@ -83,6 +83,7 @@
                 width="55"
                 height="55"
                 draggable="false"
+                onclick="clickApp()"
             />
 
             <div class="time">
@@ -94,5 +95,6 @@
         <script src="../../time.js"></script>
         <script src="../../icon.js"></script>
         <script src="paint.js"></script>
+        <script src="../minimize.js"></script>
     </body>
 </html>

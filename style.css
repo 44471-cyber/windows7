@@ -112,9 +112,7 @@ main > #topBar {
     right: 0;
 }
 
-button {
-    cursor: pointer;
-}
+button { cursor: pointer; }
 
 #buttons button {
     color: white;
