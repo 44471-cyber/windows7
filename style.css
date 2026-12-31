@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url(background.png);
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+
+.taskbar {
+    border-top: 1px solid black;
+    position: fixed;
+    align-items: center;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    background: linear-gradient(to right, rgba(29, 153, 255, 0.6), rgba(0, 64, 153, 0.6));
+    gap: 20px;
+}
+
+.time {
+    position: fixed;
+    color: white;
+    text-align: center;
+    font-size: 1.2rem;
+    right: 0;
+}
+
+.computerInfo {
+    position: fixed;
+    left: 0;
+    bottom: 55px;
+    background-color: rgba(45, 63, 91, 0.75);
+    padding: 20px;
+    border: 1px solid black;
+    border-radius: 10px 10px 0 0;
+}
+
+.computerInfo h3 {
+    color: white;
+    font-weight: 450;
+    cursor: pointer;
+    margin: 15px;
+}
+
+.computerInfo hr {
+    border: 1px solid rgb(136, 136, 136);
+    margin: auto;
+    width: 90%;
+}
+
+.otherPrograms {
+    border: 1px solid gray;
+    background-color: white;
+    border-radius: 5px;
+}
+
+.app h3 {
+    display: flex;
+    gap: 10px;
+    color: black;
+    padding: 5px;
+    margin: 5px;
+}
+
+.app h3:hover {
+    color: white;
+    background-color: rgb(10, 104, 255);
+}
+
+input {
+    outline: none;
+    border: 1px solid black;
+    width: 100%;
+    padding: 10px;
+}
+
+a { text-decoration: none; }
+
+main > #topBar {
+    background-color: rgba(30, 94, 185, 0.5);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+}
+
+#topBar p {
+    text-shadow: 0 0 5px white;
+    font-size: 1.25rem;
+}
+
+#topBar > #buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    right: 0;
+}
+
+button {
+    cursor: pointer;
+}
+
+#buttons button {
+    color: white;
+    font-weight: bolder;
+    -webkit-text-stroke: 0.5px gray;
+}
+
+#buttons *:not(#close, #close a) {
+    background-color: grey;
+    padding: 0 10px;
+}
+
+#close {
+    background-color: red;
+    padding: 0 20px;
+}
+
+#close a {
+    color: white;
+    background: none;
+}
+
+.app {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+}

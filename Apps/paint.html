@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="../style.css">
+        <link rel="icon" href="../favicon.png" type="image/png">
+        <title>Windows 7 Recreation | Paint</title>
+    </head>
+    <body>
+        <main>
+            <div id="topBar">
+                <p>Untitled - Paint</p>
+                <div id="buttons">
+                    <button>_</button>
+                    <button>O</button>
+                    <button id="close">
+                        <a href="../index.html">X</a>
+                    </button>
+                </div>
+            </div>
+
+            <div class="app"></div>
+        </main>
+
+        <div class="computerInfo" style="display: none;">
+            <div class="otherPrograms">
+                <div class="app">
+                    <h3>Getting Started</h3>
+                    <h3>Connect to a Projector</h3>
+                    <h3>Remote Desktop Connection</h3>
+                    <h3>Sticky Notes</h3>
+                    <h3>Snipping Tool</h3>
+                    <h3>Calculator</h3>
+                    <h3>
+                        <img src="../App_icons/paint.png" width="35" height="35" draggable="false">
+                        <a href="paint.html">Paint</a>
+                    </h3>
+                    <h3>XPS Viewer</h3>
+                    <h3>Windows Fax and Scan</h3>
+                    <h3>Magnifier</h3>
+                </div>
+                <input type="text" placeholder="Search programs and files">
+            </div>
+            <div class="text">
+                <h3>User</h3>
+                <h3>Documents</h3>
+                <h3>Pictures</h3>
+                <h3>Music</h3>
+                <hr>
+                <h3>Computer</h3>
+                <hr>
+                <h3>Control Panel</h3>
+                <h3>Devices and Printers</h3>
+                <h3>Default Programs</h3>
+                <h3>Help and Support</h3>
+            </div>
+        </div>
+
+        <div class="taskbar">
+            <img src="../icon.png"
+                height="55"
+                width="55"
+                alt="Windows icon"
+                draggable="false"
+                onclick="clickIcon()"
+            />
+            <img src="../App_icons/paint.png" width="55" height="55" draggable="false"/>
+
+            <div class="time">
+                <p id="currentTime">??:??:??</p>
+                <p id="currentDate">??-??-????</p>
+            </div>
+        </div>
+
+        <script src="../time.js"></script>
+        <script src="../icon.js"></script>
+    </body>
+</html>
