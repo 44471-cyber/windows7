@@ -1,4 +1,4 @@
-<div align="center" style="background: linear-gradient(to right, rgba(0, 6, 183, 0.6), rgba(0, 92, 220, 0.6));">
+<div align="center">
 
 # Windows 7 Recreation
 

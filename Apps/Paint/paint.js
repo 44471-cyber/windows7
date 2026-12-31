@@ -1,19 +1,25 @@
 const board = document.getElementById("board");
 const context = board.getContext("2d");
+
+const colorPicker = document.getElementById("colorPicker");
+const brushSize = document.getElementById("brushSize");
 let isDrawing = false;
 
-board.addEventListener("mousedown", () => {isDrawing = true});
-board.addEventListener("mouseup", () => {
+board.addEventListener("pointerdown", () => {isDrawing = true});
+board.addEventListener("pointerup", () => {
     isDrawing = false;
     context.beginPath();
 });
-board.addEventListener("mousemove", draw);
+board.addEventListener("pointerout", () => {isDrawing = false});
+board.addEventListener("pointermove", draw);
+board.style.touchAction = "none";
 
 function draw(event) {
     if (!isDrawing) return;
-    context.lineWidth = 5;
+
+    context.lineWidth = brushSize.value;
     context.lineCap = "round";
-    context.strokeStyle = "#000000";
+    context.strokeStyle = colorPicker.value;
 
     context.lineTo(event.offsetX, event.offsetY);
     context.stroke();
