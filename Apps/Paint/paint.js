@@ -3,6 +3,7 @@ const context = board.getContext("2d");
 
 const colorPicker = document.getElementById("colorPicker");
 const brushSize = document.getElementById("brushSize");
+
 let isDrawing = false;
 
 board.addEventListener("pointerdown", () => {isDrawing = true});
