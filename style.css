@@ -46,6 +46,7 @@ body {
     padding: 20px;
     border: 1px solid black;
     border-radius: 10px 10px 0 0;
+    z-index: 2;
 }
 
 .computerInfo h3 {
@@ -88,6 +89,10 @@ input {
 }
 
 a { text-decoration: none; }
+
+h3 a { color: black; }
+
+h3 a:hover { color: white; }
 
 main > #topBar {
     background-color: rgba(30, 94, 185, 0.5);
