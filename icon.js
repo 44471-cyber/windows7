@@ -1,4 +1,4 @@
-let info = document.querySelector(".computerInfo");
+let info = document.querySelector(".computer-info");
 let count = 0;
 
 function clickIcon() {
